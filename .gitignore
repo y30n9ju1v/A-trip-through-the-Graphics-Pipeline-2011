@@ -1,5 +1,2 @@
-# Obsidian
-.obsidian/
-
-# Mac OS
 .DS_Store
+*.html
