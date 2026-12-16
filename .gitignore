@@ -1,2 +1,23 @@
+# OS and editor metadata
 .DS_Store
-*.html
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Generated publication artifacts
+/*.html
+/*.pdf
+/*.epub
+/build/
+/dist/
+/output/
+/outputs/
+.book-typst-build.typ
+.probe.typ
+.diag.typ

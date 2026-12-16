@@ -93,7 +93,6 @@
 ```bash
 # 전체 도서 HTML 빌드 및 문법 검증
 asciidoctor --failure-level=WARN -o /tmp/graphics-pipeline-2011.html index.adoc
-
-# 전체 도서 PDF 빌드
-./build-pdf.sh
 ```
+
+PDF는 상위 `open-publishing-workspace`의 통합 `asciidoc-typst` 파이프라인에서 생성합니다.
