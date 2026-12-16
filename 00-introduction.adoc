@@ -1,0 +1,40 @@
+ifndef::imagesdir[:imagesdir: images]
+ifndef::stem[:stem: latexmath]
+ifndef::xrefstyle[:xrefstyle: short]
+
+[[ch-00-introduction]]
+[preface]
+== 들어가며
+
+환영합니다.
+
+이 책은 __GPU가 실제로 구현하는__ Direct3D/OpenGL 그래픽스 파이프라인(graphics pipeline)을 다루는 연재물을 엮은 것입니다. 이 내용의 상당수는 그래픽스 프로그래머들 사이에 널리 알려져 있고, 개별 구성 요소를 파고든 논문도 셀 수 없이 많습니다. 하지만 아쉬운 점이 하나 있었습니다. 아주 넓은 개요와 개별 구성 요소에 대한 극도로 상세한 자료는 많지만, 그 중간을 메워 주는 글은 거의 없고 그나마 있는 자료도 대부분 시대에 뒤떨어졌다는 것입니다.
+
+이 책은 현대적인 3D API(최소 OpenGL 2.0+ 또는 D3D9+)를 능숙하게 다루며, 그 내부가 실제로 어떻게 돌아가는지 알고 싶어 하는 그래픽스 프로그래머를 대상으로 합니다. 초보자를 위한 그래픽스 파이프라인 입문서가 __아닙니다__. 3D API를 써 본 경험이 없다면 이 책의 내용 대부분, 어쩌면 전부가 별 도움이 되지 않을 것입니다. 또한 현대 하드웨어 설계에 대한 실용적인 이해를 전제로 합니다. 적어도 레지스터(register), FIFO, 캐시(cache), 파이프라인(pipeline)이 무엇이고 어떻게 동작하는지는 알고 있어야 합니다. 마지막으로 기본적인 병렬 프로그래밍 메커니즘에 대한 이해도 필요합니다. GPU는 대규모 병렬 컴퓨터이며, 이 사실을 피해 갈 방법은 없습니다.
+
+어떤 독자들은 이 글이 그래픽스 파이프라인과 GPU를 매우 저수준(low-level)에서 다룬다고 말합니다. 하지만 이는 어디에 서서 보느냐에 따라 다릅니다. GPU 아키텍트라면 이 정도는 GPU에 대한 __고수준(high-level)__ 설명이라고 부를 것입니다. 물론 새 세대 GPU가 나올 때마다 하드웨어 리뷰 사이트에 올라오는 알록달록한 순서도만큼 고수준은 아닙니다. 솔직히 말해 그런 기사는 아무리 잘 써도 정보 밀도가 매우 낮습니다. 애초에 무언가가 실제로 어떻게 __작동하는지__ 설명하려는 게 아니라, 반짝이는 새 장비를 뽐내는 기술 화보에 가깝기 때문입니다. 이 책에서는 그보다 조금 더 알찬 내용을 담아 보려 합니다. 아쉽게도 화려한 색상이나 벤치마크 결과는 적겠지만, 대신 방대한 글과 몇 장의 단색 다이어그램, 심지어는 (__흠칫__) 수식도 조금 등장합니다. 그래도 괜찮으시다면, 이제 본격적인 여정을 시작해 보겠습니다.
+
+=== 목차
+
+* <<ch-01-software-stack,1장. 소개 및 소프트웨어 스택>>
+* <<ch-02-gpu-memory-and-command-processor,2장. GPU 메모리 아키텍처와 명령 프로세서>>
+* <<ch-03-vertex-processing,3장. 3D 파이프라인 개요와 정점 처리>>
+* <<ch-04-texture-samplers,4장. 텍스처 샘플러>>
+* <<ch-05-primitive-assembly-clip-cull-viewport,5장. 프리미티브 조립, 클리핑/컬링, 투영 및 뷰포트 변환>>
+* <<ch-06-triangle-rasterization-and-setup,6장. 삼각형 래스터화와 셋업>>
+* <<ch-07-z-stencil-processing,7장. Z/스텐실 처리: 세 가지 방식>>
+* <<ch-08-pixel-processing-fork-phase,8장. 픽셀 처리: 분기 단계(Fork Phase)>>
+* <<ch-09-pixel-processing-join-phase,9장. 픽셀 처리: 합류 단계(Join Phase)>>
+* <<ch-10-geometry-shaders,10장. 지오메트리 셰이더>>
+* <<ch-11-stream-out,11장. 스트림 아웃(Stream-Out)>>
+* <<ch-12-tessellation,12장. 테셀레이션>>
+* <<ch-13-compute-shaders,13장. 컴퓨트 셰이더>>
+
+[NOTE]
+====
+**원작 및 저작권 안내**
+
+이 책은 https://fgiesen.wordpress.com[Fabian Giesen(ryg)]이 집필한 __A trip through the Graphics Pipeline 2011__ 시리즈를 한국어로 번역·편집한 것입니다.
+
+법률이 허용하는 최대 범위 내에서 원저자 Fabian Giesen은 __A trip through the Graphics Pipeline 2011__에 대한 모든 저작권 및 인접 권리를 포기하였습니다(https://creativecommons.org/publicdomain/zero/1.0/[CC0 1.0 퍼블릭 도메인 기증]).
+====

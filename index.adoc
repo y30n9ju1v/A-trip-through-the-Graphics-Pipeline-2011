@@ -1,0 +1,81 @@
+= 그래픽스 파이프라인 여행 (2011): A trip through the Graphics Pipeline 2011
+Fabian Giesen
+:doctype: book
+:encoding: utf-8
+:lang: ko
+:stem: latexmath
+:imagesdir: images
+:icons: font
+:toc: left
+:toclevels: 3
+:toc-title: 목차
+:sectnums:
+:sectnumlevels: 3
+:sectanchors:
+:sectlinks:
+:chapter-signifier!:
+:appendix-caption: 부록
+:figure-caption: 그림
+:table-caption: 표
+:listing-caption: 코드
+:example-caption: 예제
+:note-caption: 참고
+:tip-caption: 팁
+:important-caption: 중요
+:warning-caption: 주의
+:caution-caption: 경고
+:xrefstyle: short
+:source-highlighter: rouge
+
+// ============================================================================
+// 앞부분 (Front Matter)
+// ============================================================================
+
+include::00-introduction.adoc[]
+
+// ============================================================================
+// 1부: 소프트웨어 스택, 메모리, 정점 처리 (Part I: Front-End & Vertex Pipeline)
+// ============================================================================
+
+[[part-frontend]]
+= 1부: 소프트웨어 스택과 파이프라인 프론트엔드
+
+include::01-software-stack.adoc[]
+
+include::02-gpu-memory-and-command-processor.adoc[]
+
+include::03-vertex-processing.adoc[]
+
+include::04-texture-samplers.adoc[]
+
+// ============================================================================
+// 2부: 프리미티브, 래스터화, 픽셀 처리 (Part II: Rasterization & Pixel Pipeline)
+// ============================================================================
+
+[[part-rasterization]]
+= 2부: 프리미티브 조립, 래스터화, 픽셀 처리
+
+include::05-primitive-assembly-clip-cull-viewport.adoc[]
+
+include::06-triangle-rasterization-and-setup.adoc[]
+
+include::07-z-stencil-processing.adoc[]
+
+include::08-pixel-processing-fork-phase.adoc[]
+
+include::09-pixel-processing-join-phase.adoc[]
+
+// ============================================================================
+// 3부: 확장 스테이지와 컴퓨트 (Part III: Extended Stages & Compute)
+// ============================================================================
+
+[[part-extended]]
+= 3부: 확장 파이프라인 스테이지와 컴퓨트 셰이더
+
+include::10-geometry-shaders.adoc[]
+
+include::11-stream-out.adoc[]
+
+include::12-tessellation.adoc[]
+
+include::13-compute-shaders.adoc[]
