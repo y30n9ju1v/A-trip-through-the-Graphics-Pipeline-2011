@@ -1,5 +1,7 @@
 = 그래픽스 파이프라인 여행 (2011): A trip through the Graphics Pipeline 2011
 Fabian Giesen
+:translator: y30n9ju1v
+:translator-email: y30n9ju1v@gmail.com
 :doctype: book
 :encoding: utf-8
 :lang: ko
